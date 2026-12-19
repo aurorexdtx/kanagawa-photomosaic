@@ -1,0 +1,22 @@
+# Donnees volumineuses et rendus
+data/
+output/
+*.gpkg
+*.npy
+
+# Secrets et session Pinterest (ne jamais publier)
+cookies.txt
+.env
+
+# Python / environnements virtuels
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Editeurs et systeme
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
